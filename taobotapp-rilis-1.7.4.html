@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rilis TaobotApp 1.7.4</title>
+<style>
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #1c2420; background: #f6f8f7; line-height: 1.6; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 48px; background: #fff; }
+  h1 { font-size: 1.5rem; color: #0a5c42; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; color: #0a5c42; margin: 32px 0 8px; padding-top: 24px; border-top: 1px solid #e3ebe7; }
+  p, li { font-size: 0.95rem; }
+  ul { padding-left: 20px; }
+  .updated { color: #6b7a72; font-size: 0.85rem; margin-bottom: 24px; }
+  .note { background: #eaf4ef; border-left: 4px solid #0a5c42; padding: 12px 16px; border-radius: 4px; font-size: 0.95rem; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e3ebe7; color: #6b7a72; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Rilis TaobotApp 1.7.4</h1>
+<p class="updated">9 Desember 2026 — penerus langsung versi 1.7.3 (1 Desember 2026)</p>
+
+<p class="note">Versi 1.7.4 membawa program <strong>Bonus Nonton TV</strong>, chat TV layar penuh, trade <strong>Lightning di NuxP2P</strong>, dan riwayat dompet yang lebih jujur — ditambah banyak peningkatan WASIC dan perbaikan di seluruh aplikasi.</p>
+
+<h2>🆕 Baru</h2>
+
+<h3>🎁 Bonus Nonton TV</h3>
+<ul>
+  <li>🎁 Tonton channel bertanda bonus selama 15 menit tanpa jeda dan dapatkan <strong>250 nusan per sesi</strong>, maksimal 4 sesi (1.000 nusan) per hari.</li>
+  <li>🏷️ Lencana <strong>🎁 Bonus</strong> di daftar channel TV, pencarian channel, dan beranda, supaya channel yang memberi bonus langsung terlihat.</li>
+  <li>⏳ Hitung mundur sesi bonus di layar TV, lengkap dengan status "Memproses bonus.." saat klaim diproses; sesi berikutnya mulai otomatis setelah klaim berhasil.</li>
+  <li>💰 Saldo bonus terkumpul di dialog hadiah dan dapat diajukan penarikannya begitu mencapai batas program (min. 2.500 nusan on-chain, 500 nusan via Lightning).</li>
+  <li>📺 Channel <strong>Live Event (Acara Khusus)</strong> ikut dihitung sebagai channel bonus, dan kategori yang kosong kini menampilkan "Data Kosong" di atas tombol Kembali.</li>
+</ul>
+
+<h3>📺 TV Layar Penuh</h3>
+<ul>
+  <li>💬 Hujan chat di layar penuh: pesan penonton mengalir di sisi layar dengan reaksi cepat dan tombol berbagi "sedang menonton".</li>
+  <li>🙈 Tombol tampil/sembunyi chat kini ada di bar kontrol player, sejajar dengan tombol suara dan favorit.</li>
+  <li>🔄 Layar penuh mengikuti sensor rotasi perangkat, jadi tetap berputar walau rotasi otomatis dimatikan.</li>
+</ul>
+
+<h3>⚡ NuxP2P Lightning</h3>
+<ul>
+  <li>⚡ Trade NUX lewat Lightning kini tersedia: minimum trade <strong>Rp15.000</strong> dengan biaya 5%, lengkap dengan chip jalur di kartu penawaran.</li>
+  <li>🧭 Alur trade 5 langkah dengan invoice pembeli, hold, dan bond sebagai pengaman.</li>
+  <li>🔔 Notifikasi trade Lightning kini membawa baris Jalur, supaya jenis trade langsung terlihat.</li>
+</ul>
+
+<h3>🧩 Lainnya</h3>
+<ul>
+  <li>💰 <strong>Riwayat dompet yang lebih jujur:</strong> pembayaran masuk kini tersinkron dari electrs; transaksi kirim yang terbukti gagal karena inputnya sudah terpakai transaksi lain ditandai "Failed".</li>
+  <li>📡 Halaman siaran transaksi punya tombol <strong>Force broadcast</strong> untuk mencoba ulang siaran yang sebelumnya ditolak.</li>
+  <li>🛡️ <strong>Pengaman kirim:</strong> pengiriman ditolak sebelum konfirmasi kalau inputnya sudah terpakai oleh transaksi lain yang masih tertunda.</li>
+</ul>
+
+<h2>⬆️ Peningkatan</h2>
+<ul>
+  <li>⛏️ <strong>WASIC:</strong> tombol Perpanjang tetap tampil saat mendekati batas waktu (nonaktif dengan alasan, bukan hilang); akhir sewa kini disinkronkan dengan MiningRigRentals, jadi perpanjangan dari MRR dikenali dan pesanan yang selesai padahal sewanya masih berjalan dibuka lagi.</li>
+  <li>📋 <strong>WASIC:</strong> perintah /kondisi untuk memeriksa kondisi rig yang sedang disewa, lengkap dengan riwayat hashrate.</li>
+  <li>📊 <strong>WASIC:</strong> halaman Pool menampilkan daftar pekerja dan grafik riwayat hashrate pool; kartu rig menampilkan bendera region.</li>
+  <li>💳 <strong>WASIC:</strong> kartu pesanan bank menampilkan metode pembayaran dan biaya kripto; push "selesai" membawa jam akhir dari server; jam akhir sewa di pesan bot tampil dalam WIB; bilah progres untuk pesanan yang sedang berjalan.</li>
+  <li>🔄 <strong>TV:</strong> sumber cadangan kini bernama Server 1, 2, 3; riwayat dialog hadiah tampil dalam waktu lokal perangkat; chat layar penuh pindah ke kiri dengan 6 chip; hitung mundur bonus di baris sendiri yang ikut bersembunyi dengan kontrol.</li>
+  <li>🌐 <strong>Dompet:</strong> pilihan node per koin dengan endpoint Esplora kustom dan tombol Test.</li>
+  <li>📶 <strong>Bonus:</strong> sesi lebih tahan terhadap jaringan buruk — heartbeat dan klaim dicoba ulang otomatis.</li>
+</ul>
+
+<h2>🔧 Perbaikan</h2>
+<ul>
+  <li>🎁 Dialog hadiah tidak lagi blank saat riwayat berisi tanggal ISO.</li>
+  <li>🏷️ Lencana hadiah tidak lagi menampilkan teks "U0001F381".</li>
+  <li>🧾 Riwayat: perbaikan import yang hilang dan pembayaran masuk yang tampil ganda.</li>
+  <li>📶 Sesi bonus: heartbeat dan klaim tidak lagi ditolak gerbang alamat; kontrak sesi diselaraskan dengan server.</li>
+  <li>🎬 Notifikasi tonton TV: baris kosong ganda dihapus.</li>
+</ul>
+
+<footer>TaobotApp 1.7.4 — daftar perubahan sejak versi 1.7.3.</footer>
+</main>
+</body>
+</html>
